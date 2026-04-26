@@ -2,7 +2,7 @@
 
 Public release artifacts for [okWOW](https://okwow.ai), the macOS desktop app.
 
-Source code lives in the private [ok-wow-desktop](https://github.com/ok-wow/ok-wow-desktop) repo. This repo only hosts release downloads and the auto-updater manifest (`latest-mac.yml`).
+Source code lives in the private ok-wow-desktop repo. This repo only hosts release downloads and the auto-updater manifest (`latest-mac.yml`).
 
 ## Install
 
